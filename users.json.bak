@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "58885256d98607aca6c2e04b5e83e20943cab9538361ed9545449e90090c210d",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797692548.6263506
+  },
+  "fireking228": {
+    "password": "58885256d98607aca6c2e04b5e83e20943cab9538361ed9545449e90090c210d",
+    "is_admin": true,
+    "credits": 20,
+    "guilds": [],
+    "created": 1797692548.6282425
+  }
+}
